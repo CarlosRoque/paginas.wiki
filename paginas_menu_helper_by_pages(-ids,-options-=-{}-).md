@@ -1,4 +1,4 @@
-this helper method generated the markup for links to the pages passed in a hash  
+this helper method generates the markup for links to the pages passed in a hash  
 paginas_menu_helper_by_pages( ids, options = {} )  
   
 Usage
