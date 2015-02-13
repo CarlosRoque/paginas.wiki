@@ -1,5 +1,3 @@
-Installing
------------
 Add these to your Gemfile
 ```ruby
 gem "paginas"
