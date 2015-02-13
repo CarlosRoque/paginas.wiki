@@ -24,4 +24,4 @@ links = paginas_menu_helper_by_pages ids, options
 This will generate 
 ```html
 <ul><li><a href="/preview/1">Page</a></li><li><a href="/preview/2">Another Page</a></li></ul>
-``
+```
