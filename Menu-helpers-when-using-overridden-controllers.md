@@ -3,7 +3,7 @@ This can easily be done by passing the new controller name in the options hash. 
 ```ruby
 options = {:controller=> 'pages'}
 ```
-This is only necessary if you intend to use the the 
+This is only necessary if you intend to use
 ```ruby
 :active_class => 'active'
 ```
