@@ -15,3 +15,8 @@ to display a page to the world use links of the form
 ```bash
 yourappurl/sp/display/:id
 ```
+Perform a 
+```bash
+rake routes
+```
+to view all the route helpers available to your app
