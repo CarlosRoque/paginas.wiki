@@ -43,3 +43,8 @@ To display a page to the world use links of the form
 ```bash
 yourappurl/display/:id
 ```
+Perform a 
+```hash
+rake routes
+```
+to view all the route helpers available to you
