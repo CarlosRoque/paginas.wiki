@@ -26,9 +26,6 @@ so your controller will look like this:
 ```ruby
 class Paginascont::CategoriesController < Paginas::CategoriesController
   #... some other code ...
-def index
-    @categories = Paginas::Category.page(params[:page]).per(10)
-  end
   def create
       @category = Paginas::Category.new(category_params)
       if @category.save
